@@ -1,0 +1,16 @@
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.exe
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.deps.json
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.runtimeconfig.json
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.runtimeconfig.dev.json
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.dll
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\bin\Debug\net10.0\BarracaDoChaves.pdb
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.AssemblyInfoInputs.cache
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.AssemblyInfo.cs
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.csproj.CoreCompileInputs.cache
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.dll
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\refint\BarracaDoChaves.dll
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.pdb
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaDoChaves.genruntimeconfig.cache
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\ref\BarracaDoChaves.dll
+C:\Users\miche\Downloads\Trabalho N2-1 POO-20261123T144629Z-1-001\Trabalho N2-1 POO\BarracaDoChaves\obj\Debug\net10.0\BarracaD.5B7D8DE2.Up2Date

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "y8fmGEDfP1Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\miche\\Downloads\\Trabalho N2-1 POO-20261123T144629Z-1-001\\Trabalho N2-1 POO\\BarracaDoChaves\\BarracaDoChaves.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\miche\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
