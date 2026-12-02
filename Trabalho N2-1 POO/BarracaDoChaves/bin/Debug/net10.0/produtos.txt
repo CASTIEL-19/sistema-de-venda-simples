@@ -1,3 +1,0 @@
-1;Refresco de limao;Parece tamarindo, mas tem gosto de groselha.;5;12
-2;Refresco de tamarindo;Parece groselha, mas tem gosto de limao.;6;10
-3;Refresco de groselha;Parece limao, mas tem gosto de tamarindo.;7;8
