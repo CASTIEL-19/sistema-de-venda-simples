@@ -1,2 +1,2 @@
 # sistema-de-venda-simples
-Sistema de console em C# para cadastro de produtos, controle de vendas, persistência de dados em arquivo e testes automatizados.
+Sistema em C# para gestão de produtos e vendas no console, com persistência de dados em arquivo e suíte de testes unitários.
